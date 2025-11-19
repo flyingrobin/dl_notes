@@ -279,11 +279,11 @@ with torch.no_grad():
     So we write:
     ```
     for step in range(num_steps):
-    mu, beta = model(x)
-    loss = loss_fn(...)
-    opt.zero_grad()
-    loss.backward()  # gradient computation
-    opt.step()       # update parameters
+      mu, beta = model(x)
+      loss = loss_fn(...)
+      opt.zero_grad()
+      loss.backward()  # gradient computation
+      opt.step()       # update parameters
 
     ```
     This gives **maximum flexibility**.
