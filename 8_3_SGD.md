@@ -85,7 +85,7 @@ This is mathematically equivalent to running SGD with a **global batch size = lo
 ### **Generalization vs. Optimization Stability**
 
 - In theory: smaller batches → more gradient noise → better generalization.
-- In practice:   Batch size = 1 is **too slow**, too noisy, and breaks BatchNorm.   Modern deep networks benefit more from stable gradients than extreme noise.
+- In practice:
   - Batch size = 1 is **too slow**, too noisy, and breaks BatchNorm.
   - Modern deep networks benefit more from stable gradients than extreme noise.
 
@@ -203,7 +203,7 @@ Each GPU has a full copy of the model and computes:
 
 - forward on its minibatch
 - backward on its minibatch
-- produces local gradient [[MI::g_i]]
+- produces local gradient $g_i$
 
 ### **2. GPUs synchronize gradients (AllReduce)**
 
